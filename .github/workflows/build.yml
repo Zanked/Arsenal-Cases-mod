@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       archive:
-        description: "Archive to build (default: the zip changed in the last commit, or arsenalcases_v0_2_4.zip)"
+        description: "Archive to build (default: the zip changed in the last commit, or arsenalcases_v0_2_5.zip)"
         required: false
         default: ""
 
@@ -30,7 +30,7 @@ jobs:
           if [ -z "$ARCHIVE" ]; then
             ARCHIVE=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- '*.zip' 2>/dev/null | head -n 1 || true)
           fi
-          [ -n "$ARCHIVE" ] || ARCHIVE="arsenalcases_v0_2_4.zip"
+          [ -n "$ARCHIVE" ] || ARCHIVE="arsenalcases_v0_2_5.zip"
           [ -f "$ARCHIVE" ] || { echo "Archive not found: $ARCHIVE"; exit 1; }
           rm -rf project && mkdir project
           unzip -q "$ARCHIVE" -d project
