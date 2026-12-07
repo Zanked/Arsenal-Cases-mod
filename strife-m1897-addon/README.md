@@ -1,0 +1,5 @@
+# T8 Strife — M1897 add-on
+
+Файлы для пака T8 Strife v19: распакуй/скопируй содержимое этой папки поверх пака (с заменой lang и gunpack.meta.json).
+Добавляет `t8strife:m1897` + скины: Solar, Ice Blue, Bubblegum (статичные), Nebula, Crimson Void, Ritual (анимированные).
+Скины подключаются к кейсу Arsenal Cases автоматически через `arsenal_skins/*.json`.

@@ -1,0 +1,46 @@
+{
+  "gun": "t8strife:m1897",
+  "rarity": "legendary",
+  "name": "skin.t8strife.m1897_nebula",
+  "color": "#7B4DFF",
+  "texture": "t8strife:textures/gun/skin/m1897_nebula.png",
+  "glow_data": "t8strife:textures/gun/skin/m1897_nebula_glow.png",
+  "region": [
+    0,
+    1024,
+    512,
+    512
+  ],
+  "display": "t8strife:m1897_nebula",
+  "palette": [
+    [
+      0.0,
+      "#1A0640"
+    ],
+    [
+      0.3,
+      "#5B1FD1"
+    ],
+    [
+      0.6,
+      "#3E7BFF"
+    ],
+    [
+      0.85,
+      "#9FE3FF"
+    ],
+    [
+      1.0,
+      "#FFFFFF"
+    ]
+  ],
+  "pulse_seconds": 4.2,
+  "wave_seconds": 5.0,
+  "wave_width": 0.24,
+  "base_glow": 0.4,
+  "cutoff": 0.16,
+  "spark_seconds": 1.7,
+  "cases": [
+    "arsenalcases:first_case"
+  ]
+}

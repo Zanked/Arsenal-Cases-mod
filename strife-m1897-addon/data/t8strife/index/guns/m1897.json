@@ -1,0 +1,8 @@
+{
+  "name": "t8strife.gun.m1897.name",
+  "tooltip": "t8strife.gun.m1897.desc",
+  "display": "t8strife:m1897_display",
+  "data": "t8strife:m1897_data",
+  "type": "shotgun",
+  "sort": 201
+}

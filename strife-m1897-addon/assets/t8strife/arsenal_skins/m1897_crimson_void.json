@@ -1,0 +1,46 @@
+{
+  "gun": "t8strife:m1897",
+  "rarity": "legendary",
+  "name": "skin.t8strife.m1897_crimson_void",
+  "color": "#D90D0D",
+  "texture": "t8strife:textures/gun/skin/m1897_crimson_void.png",
+  "glow_data": "t8strife:textures/gun/skin/m1897_crimson_void_glow.png",
+  "region": [
+    0,
+    1024,
+    512,
+    512
+  ],
+  "display": "t8strife:m1897_crimson_void",
+  "palette": [
+    [
+      0.0,
+      "#2A0006"
+    ],
+    [
+      0.3,
+      "#A30A12"
+    ],
+    [
+      0.6,
+      "#FF3A1A"
+    ],
+    [
+      0.85,
+      "#FFA65A"
+    ],
+    [
+      1.0,
+      "#FFF2DC"
+    ]
+  ],
+  "pulse_seconds": 4.2,
+  "wave_seconds": 5.0,
+  "wave_width": 0.24,
+  "base_glow": 0.4,
+  "cutoff": 0.16,
+  "spark_seconds": 1.7,
+  "cases": [
+    "arsenalcases:first_case"
+  ]
+}
