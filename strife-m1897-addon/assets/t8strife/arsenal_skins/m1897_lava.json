@@ -1,0 +1,46 @@
+{
+  "gun": "t8strife:m1897",
+  "rarity": "legendary",
+  "name": "skin.t8strife.m1897_lava",
+  "color": "#FF5A14",
+  "texture": "t8strife:textures/gun/skin/m1897_lava.png",
+  "glow_data": "t8strife:textures/gun/skin/m1897_lava_glow.png",
+  "region": [
+    0,
+    1024,
+    512,
+    512
+  ],
+  "display": "t8strife:m1897_lava",
+  "palette": [
+    [
+      0.0,
+      "#2A0500"
+    ],
+    [
+      0.3,
+      "#B01800"
+    ],
+    [
+      0.6,
+      "#FF5A00"
+    ],
+    [
+      0.85,
+      "#FFB020"
+    ],
+    [
+      1.0,
+      "#FFF2A0"
+    ]
+  ],
+  "pulse_seconds": 5.0,
+  "wave_seconds": 2.5,
+  "wave_width": 0.28,
+  "base_glow": 0.5,
+  "cutoff": 0.2,
+  "spark_seconds": 1.5,
+  "cases": [
+    "arsenalcases:first_case"
+  ]
+}
