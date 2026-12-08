@@ -1,0 +1,46 @@
+{
+  "gun": "t8strife:m1897",
+  "rarity": "legendary",
+  "name": "skin.t8strife.m1897_plasma",
+  "color": "#1E90FF",
+  "texture": "t8strife:textures/gun/skin/m1897_plasma.png",
+  "glow_data": "t8strife:textures/gun/skin/m1897_plasma_glow.png",
+  "region": [
+    0,
+    1024,
+    768,
+    768
+  ],
+  "display": "t8strife:m1897_plasma",
+  "palette": [
+    [
+      0.0,
+      "#000C30"
+    ],
+    [
+      0.3,
+      "#0035B0"
+    ],
+    [
+      0.6,
+      "#0E9BFF"
+    ],
+    [
+      0.85,
+      "#7EDCFF"
+    ],
+    [
+      1.0,
+      "#F0FFFF"
+    ]
+  ],
+  "pulse_seconds": 4.0,
+  "wave_seconds": 3.0,
+  "wave_width": 0.28,
+  "base_glow": 0.5,
+  "cutoff": 0.2,
+  "spark_seconds": 1.5,
+  "cases": [
+    "arsenalcases:first_case"
+  ]
+}
