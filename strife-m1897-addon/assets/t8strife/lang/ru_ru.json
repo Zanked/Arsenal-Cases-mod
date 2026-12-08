@@ -36,5 +36,7 @@
   "skin.t8strife.m1897_carbon": "M1897 | Карбон",
   "skin.t8strife.m1897_woodland": "M1897 | Вудленд",
   "skin.t8strife.m1897_damascus": "M1897 | Дамасская сталь",
-  "skin.t8strife.m1897_sakura": "M1897 | Сакура"
+  "skin.t8strife.m1897_sakura": "M1897 | Сакура",
+  "t8strife.gun.icr7.name": "ICR-7",
+  "t8strife.gun.icr7.desc": "Штурмовая винтовка с высокой точностью. 30 патронов, авто и одиночные."
 }

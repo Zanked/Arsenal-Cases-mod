@@ -36,5 +36,7 @@
   "skin.t8strife.m1897_carbon": "M1897 | Carbon Fiber",
   "skin.t8strife.m1897_woodland": "M1897 | Woodland",
   "skin.t8strife.m1897_damascus": "M1897 | Damascus Steel",
-  "skin.t8strife.m1897_sakura": "M1897 | Sakura Dream"
+  "skin.t8strife.m1897_sakura": "M1897 | Sakura Dream",
+  "t8strife.gun.icr7.name": "ICR-7",
+  "t8strife.gun.icr7.desc": "Assault rifle with high accuracy. 30 rounds, auto and semi."
 }

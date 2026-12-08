@@ -1,0 +1,8 @@
+{
+  "name": "t8strife.gun.t8_strife.name",
+  "tooltip": "t8strife.gun.t8_strife.desc",
+  "display": "t8strife:t8_strife_display",
+  "data": "t8strife:t8_strife_data",
+  "type": "pistol",
+  "sort": 200
+}

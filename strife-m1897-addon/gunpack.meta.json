@@ -1,12 +1,12 @@
 {
   "namespace": "t8strife",
   "name": "t8strife",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "license": "Personal use",
   "authors": [
     "converted from Black Ops 4 assets"
   ],
-  "description": "T8 Strife pistol (port) + M1897 trench gun for TACZ",
+  "description": "T8 Strife pistol (port) + M1897 trench gun + ICR-7 rifle for TACZ",
   "dependencies": {
     "tacz": "[1.2.0,)",
     "minecraft": "[1.21.1]"

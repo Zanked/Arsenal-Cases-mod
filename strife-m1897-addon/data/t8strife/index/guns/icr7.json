@@ -1,0 +1,8 @@
+{
+  "name": "t8strife.gun.icr7.name",
+  "tooltip": "t8strife.gun.icr7.desc",
+  "display": "t8strife:icr7_display",
+  "data": "t8strife:icr7_data",
+  "type": "rifle",
+  "sort": 202
+}
